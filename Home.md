@@ -3,6 +3,8 @@
 The aim of building the project is to improve the android skills while implementing the following things:
 * RecyclerView
 * ListView
+* Glide
+* Volley
 * Learning about AdapterView
 * Implementing the SQLOpenHelper 
 * Making HTTP Req. from android application and to receive responses
